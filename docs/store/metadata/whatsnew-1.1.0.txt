@@ -4,5 +4,5 @@
 • Leiste „Nächster Schritt“ zeigt jederzeit, was gerade zu tun ist
 • Konto-Seite neu: Statistik, Freunde, Plätze und Konto in Reitern
 • Der Server wertet jede Hand selbst aus
-• „Kauf mir eine Spezi“: freiwilliges Trinkgeld, schaltet nichts frei
+• Spiellogik (Wertung, Bots) kann ohne neue App-Version aktualisiert werden – die App läuft weiterhin auch offline
 • Viele kleine Verbesserungen und Fehlerbehebungen

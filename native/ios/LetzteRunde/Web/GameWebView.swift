@@ -54,8 +54,9 @@ struct GameWebView: UIViewRepresentable {
         cfg.mediaTypesRequiringUserActionForPlayback = []
         cfg.websiteDataStore = .default()        // localStorage (Geräteschlüssel, Name, Statistik) bleibt erhalten
         cfg.userContentController.add(context.coordinator, name: "kr")
-        // Die Seite fragt hiermit, ob die App das native Anmeldeformular anbietet (nur iOS)
-        cfg.userContentController.addUserScript(WKUserScript(source: "window.KR_NATIVE={auth:1,tip:1,lang:'\(Lang.code)'};",
+        // Die Seite fragt hiermit, ob die App das native Anmeldeformular anbietet (nur iOS). Ohne tip:1 kein Spezi-Knopf –
+        // die Trinkgeld-IAPs sind vorerst raus (App Review 2026-10, Sandbox lieferte keine Produkte); TipJar bleibt für später.
+        cfg.userContentController.addUserScript(WKUserScript(source: "window.KR_NATIVE={auth:1,lang:'\(Lang.code)'};",
                                                              injectionTime: .atDocumentStart, forMainFrameOnly: true))
         cfg.applicationNameForUserAgent = "LetzteRundeApp/1"
         let web = WKWebView(frame: .zero, configuration: cfg)

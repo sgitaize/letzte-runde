@@ -6,7 +6,6 @@ struct LetzteRundeApp: App {
 
     init() {
         NodeHost.shared.start()
-        Task { @MainActor in await TipJar.shared.load() }   // Trinkgeld-Produkte vorladen: das Blatt zeigt sie dann sofort
     }
 
     var body: some Scene {

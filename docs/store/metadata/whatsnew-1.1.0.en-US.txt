@@ -4,5 +4,5 @@
 • “Next step” bar always shows what to do right now
 • New account page: statistics, friends, seats and account in tabs
 • The server evaluates every hand itself
-• “Buy me a Spezi”: optional tip, unlocks nothing
+• Game logic (scoring, bots) can be updated without a new app version – the app always works offline too
 • Many small improvements and fixes
