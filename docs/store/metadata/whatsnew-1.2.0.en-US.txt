@@ -1,0 +1,7 @@
+• New, tidier interface: fewer buttons, more room for the game
+• Start page with three clear options: create a room, join, or practice alone
+• Chips now lie on the table; on phones your cards and chip sit side by side
+• Less common functions have moved to the “⋯” menu
+• Reworked designs: Plain, Casino Vegas, Arcade and Windows 95
+• Revealing cards works again after a short connection drop
+• Many small improvements
